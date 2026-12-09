@@ -13,6 +13,10 @@
 | TikTok | TikTok Strategist |
 | Instagram Reels | Instagram Curator |
 | Видео для рекламы | Ad Creative Strategist |
+| Монтаж из своих клипов, порядок сцен («Сцена агент») | scena-agent |
+| Текст и анимация в стиле Apple («Apple агент») | apple-agent |
+| Переходы между сценами («Переход агент») | perehod-agent |
+| Грейдинг и цвета бренда («Color агент») | color-agent |
 
 Мелкую задачу проще попросить напрямую, без агента. Агент нужен, когда работа большая: план, аудит, серия текстов.
 
